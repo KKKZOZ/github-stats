@@ -150,11 +150,11 @@
       <foreignObject x="21" y="17" width="428.4" height="217.8">
         <div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
 
-          <h2>31 Implemented Languages (by Repo File Size %):</h2>
+          <h2>32 Implemented Languages (by Repo File Size %):</h2>
 
           <div>
             <span class="progress">
-              <span style="background-color: #3572A5;width: 71.30484%;" class="progress-item"></span><span style="background-color: #dea584;width: 11.95409%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 5.65667%;" class="progress-item"></span><span style="background-color: #3A4E3A;width: 3.08692%;" class="progress-item"></span><span style="background-color: #239dad;width: 2.38499%;" class="progress-item"></span><span style="background-color: #00ADD8;width: 1.04409%;" class="progress-item"></span><span style="background-color: #41b883;width: 1.00361%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 0.97950%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.64913%;" class="progress-item"></span><span style="background-color: #c6538c;width: 0.46889%;" class="progress-item"></span><span style="background-color: #b07219;width: 0.44415%;" class="progress-item"></span><span style="background-color: #3178c6;width: 0.26726%;" class="progress-item"></span><span style="background-color: #DA3434;width: 0.19655%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.14561%;" class="progress-item"></span><span style="background-color: #4E9906;width: 0.10390%;" class="progress-item"></span><span style="background-color: #8f14e9;width: 0.08219%;" class="progress-item"></span><span style="background-color: #663399;width: 0.07092%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.05120%;" class="progress-item"></span><span style="background-color: #a52a22;width: 0.02302%;" class="progress-item"></span><span style="background-color: #D12127;width: 0.01737%;" class="progress-item"></span><span style="background-color: #DA5B0B;width: 0.01585%;" class="progress-item"></span><span style="background-color: #555555;width: 0.01104%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.01088%;" class="progress-item"></span><span style="background-color: #844FBA;width: 0.00831%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.00617%;" class="progress-item"></span><span style="background-color: #7e7eff;width: 0.00502%;" class="progress-item"></span><span style="background-color: #427819;width: 0.00247%;" class="progress-item"></span><span style="background-color: #f7931e;width: 0.00231%;" class="progress-item"></span><span style="background-color: #8ea64c;width: 0.00177%;" class="progress-item"></span><span style="background-color: #f0a9f0;width: 0.00095%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.00035%;" class="progress-item"></span>
+              <span style="background-color: #3572A5;width: 71.52222%;" class="progress-item"></span><span style="background-color: #dea584;width: 11.60912%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 5.53549%;" class="progress-item"></span><span style="background-color: #3A4E3A;width: 3.09423%;" class="progress-item"></span><span style="background-color: #239dad;width: 2.60170%;" class="progress-item"></span><span style="background-color: #00ADD8;width: 1.01714%;" class="progress-item"></span><span style="background-color: #41b883;width: 0.97770%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 0.96053%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.63644%;" class="progress-item"></span><span style="background-color: #c6538c;width: 0.45679%;" class="progress-item"></span><span style="background-color: #b07219;width: 0.43268%;" class="progress-item"></span><span style="background-color: #3178c6;width: 0.26036%;" class="progress-item"></span><span style="background-color: #DA3434;width: 0.19456%;" class="progress-item"></span><span style="background-color: #4F3A4F;width: 0.14858%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.14394%;" class="progress-item"></span><span style="background-color: #4E9906;width: 0.10385%;" class="progress-item"></span><span style="background-color: #8f14e9;width: 0.08063%;" class="progress-item"></span><span style="background-color: #663399;width: 0.07202%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.05043%;" class="progress-item"></span><span style="background-color: #a52a22;width: 0.02242%;" class="progress-item"></span><span style="background-color: #D12127;width: 0.01692%;" class="progress-item"></span><span style="background-color: #DA5B0B;width: 0.01544%;" class="progress-item"></span><span style="background-color: #555555;width: 0.01076%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.01060%;" class="progress-item"></span><span style="background-color: #844FBA;width: 0.00855%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.00601%;" class="progress-item"></span><span style="background-color: #7e7eff;width: 0.00325%;" class="progress-item"></span><span style="background-color: #427819;width: 0.00240%;" class="progress-item"></span><span style="background-color: #f7931e;width: 0.00225%;" class="progress-item"></span><span style="background-color: #8ea64c;width: 0.00172%;" class="progress-item"></span><span style="background-color: #f0a9f0;width: 0.00092%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.00034%;" class="progress-item"></span>
             </span>
           </div>
 
@@ -176,7 +176,7 @@
                         Python
                     </span>
                     <span class="percent">
-                        71.30%
+                        71.52%
                     </span>
             </li>
             <li style="animation-delay: 150ms;">
@@ -195,7 +195,7 @@
                         Rust
                     </span>
                     <span class="percent">
-                        11.95%
+                        11.61%
                     </span>
             </li>
             <li style="animation-delay: 300ms;">
@@ -214,7 +214,7 @@
                         C++
                     </span>
                     <span class="percent">
-                        5.66%
+                        5.54%
                     </span>
             </li>
             <li style="animation-delay: 450ms;">
@@ -252,7 +252,7 @@
                         Typst
                     </span>
                     <span class="percent">
-                        2.38%
+                        2.60%
                     </span>
             </li>
             <li style="animation-delay: 750ms;">
@@ -271,7 +271,7 @@
                         Go
                     </span>
                     <span class="percent">
-                        1.04%
+                        1.02%
                     </span>
             </li>
             <li style="animation-delay: 900ms;">
@@ -290,7 +290,7 @@
                         Vue
                     </span>
                     <span class="percent">
-                        1.00%
+                        0.98%
                     </span>
             </li>
             <li style="animation-delay: 1050ms;">
@@ -309,7 +309,7 @@
                         JavaScript
                     </span>
                     <span class="percent">
-                        0.98%
+                        0.96%
                     </span>
             </li>
             <li style="animation-delay: 1200ms;">
@@ -328,7 +328,7 @@
                         Shell
                     </span>
                     <span class="percent">
-                        0.65%
+                        0.64%
                     </span>
             </li>
             <li style="animation-delay: 1350ms;">
@@ -347,7 +347,7 @@
                         SCSS
                     </span>
                     <span class="percent">
-                        0.47%
+                        0.46%
                     </span>
             </li>
             <li style="animation-delay: 1500ms;">
@@ -366,7 +366,7 @@
                         Java
                     </span>
                     <span class="percent">
-                        0.44%
+                        0.43%
                     </span>
             </li>
             <li style="animation-delay: 1650ms;">
@@ -385,7 +385,7 @@
                         TypeScript
                     </span>
                     <span class="percent">
-                        0.27%
+                        0.26%
                     </span>
             </li>
             <li style="animation-delay: 1800ms;">
@@ -404,10 +404,29 @@
                         CMake
                     </span>
                     <span class="percent">
-                        0.20%
+                        0.19%
                     </span>
             </li>
             <li style="animation-delay: 1950ms;">
+                    <svg xmlns="http://www.w3.org/2000/svg" 
+                         class="octicon" 
+                         style="fill:#4F3A4F;"
+                         viewBox="0 0 16 16" 
+                         version="1.1" 
+                         width="16" 
+                         height="16">
+                            <path fill-rule="evenodd" 
+                                  d="M8 4a4 4 0 100 8 4 4 0 000-8z">
+                            </path>
+                    </svg>
+                    <span class="lang">
+                        HIP
+                    </span>
+                    <span class="percent">
+                        0.15%
+                    </span>
+            </li>
+            <li style="animation-delay: 2100ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#e34c26;"
@@ -423,10 +442,10 @@
                         HTML
                     </span>
                     <span class="percent">
-                        0.15%
+                        0.14%
                     </span>
             </li>
-            <li style="animation-delay: 2100ms;">
+            <li style="animation-delay: 2250ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#4E9906;"
@@ -445,7 +464,7 @@
                         0.10%
                     </span>
             </li>
-            <li style="animation-delay: 2250ms;">
+            <li style="animation-delay: 2400ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#8f14e9;"
@@ -464,7 +483,7 @@
                         0.08%
                     </span>
             </li>
-            <li style="animation-delay: 2400ms;">
+            <li style="animation-delay: 2550ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#663399;"
@@ -483,7 +502,7 @@
                         0.07%
                     </span>
             </li>
-            <li style="animation-delay: 2550ms;">
+            <li style="animation-delay: 2700ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#384d54;"
@@ -502,7 +521,7 @@
                         0.05%
                     </span>
             </li>
-            <li style="animation-delay: 2700ms;">
+            <li style="animation-delay: 2850ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#a52a22;"
@@ -521,7 +540,7 @@
                         0.02%
                     </span>
             </li>
-            <li style="animation-delay: 2850ms;">
+            <li style="animation-delay: 3000ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#D12127;"
@@ -540,7 +559,7 @@
                         0.02%
                     </span>
             </li>
-            <li style="animation-delay: 3000ms;">
+            <li style="animation-delay: 3150ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#DA5B0B;"
@@ -559,7 +578,7 @@
                         0.02%
                     </span>
             </li>
-            <li style="animation-delay: 3150ms;">
+            <li style="animation-delay: 3300ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#555555;"
@@ -578,7 +597,7 @@
                         0.01%
                     </span>
             </li>
-            <li style="animation-delay: 3300ms;">
+            <li style="animation-delay: 3450ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#384d54;"
@@ -597,7 +616,7 @@
                         0.01%
                     </span>
             </li>
-            <li style="animation-delay: 3450ms;">
+            <li style="animation-delay: 3600ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#844FBA;"
@@ -616,7 +635,7 @@
                         0.01%
                     </span>
             </li>
-            <li style="animation-delay: 3600ms;">
+            <li style="animation-delay: 3750ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#C1F12E;"
@@ -635,7 +654,7 @@
                         0.01%
                     </span>
             </li>
-            <li style="animation-delay: 3750ms;">
+            <li style="animation-delay: 3900ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#7e7eff;"
@@ -651,10 +670,10 @@
                         Nix
                     </span>
                     <span class="percent">
-                        0.01%
+                        0.00%
                     </span>
             </li>
-            <li style="animation-delay: 3900ms;">
+            <li style="animation-delay: 4050ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#427819;"
@@ -673,7 +692,7 @@
                         0.00%
                     </span>
             </li>
-            <li style="animation-delay: 4050ms;">
+            <li style="animation-delay: 4200ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#f7931e;"
@@ -692,7 +711,7 @@
                         0.00%
                     </span>
             </li>
-            <li style="animation-delay: 4200ms;">
+            <li style="animation-delay: 4350ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#8ea64c;"
@@ -711,7 +730,7 @@
                         0.00%
                     </span>
             </li>
-            <li style="animation-delay: 4350ms;">
+            <li style="animation-delay: 4500ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#f0a9f0;"
@@ -730,7 +749,7 @@
                         0.00%
                     </span>
             </li>
-            <li style="animation-delay: 4500ms;">
+            <li style="animation-delay: 4650ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#3D6117;"
