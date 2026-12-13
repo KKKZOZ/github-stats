@@ -154,7 +154,7 @@
 
           <div>
             <span class="progress">
-              <span style="background-color: #dea584;width: 30.78466%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 17.97718%;" class="progress-item"></span><span style="background-color: #239dad;width: 14.39917%;" class="progress-item"></span><span style="background-color: #3572A5;width: 12.43820%;" class="progress-item"></span><span style="background-color: #00ADD8;width: 5.18346%;" class="progress-item"></span><span style="background-color: #41b883;width: 4.98247%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 4.89498%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.32784%;" class="progress-item"></span><span style="background-color: #b07219;width: 2.20500%;" class="progress-item"></span><span style="background-color: #3178c6;width: 1.32680%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.80584%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.73351%;" class="progress-item"></span><span style="background-color: #4E9906;width: 0.52924%;" class="progress-item"></span><span style="background-color: #8f14e9;width: 0.41287%;" class="progress-item"></span><span style="background-color: #663399;width: 0.36702%;" class="progress-item"></span><span style="background-color: #DA3434;width: 0.32079%;" class="progress-item"></span><span style="background-color: #D12127;width: 0.08624%;" class="progress-item"></span><span style="background-color: #DA5B0B;width: 0.07868%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.05403%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.03064%;" class="progress-item"></span><span style="background-color: #7e7eff;width: 0.01656%;" class="progress-item"></span><span style="background-color: #427819;width: 0.01224%;" class="progress-item"></span><span style="background-color: #f7931e;width: 0.01149%;" class="progress-item"></span><span style="background-color: #8ea64c;width: 0.00876%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.00587%;" class="progress-item"></span><span style="background-color: #f0a9f0;width: 0.00471%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.00175%;" class="progress-item"></span>
+              <span style="background-color: #dea584;width: 30.61646%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 17.87896%;" class="progress-item"></span><span style="background-color: #239dad;width: 14.82589%;" class="progress-item"></span><span style="background-color: #3572A5;width: 12.37025%;" class="progress-item"></span><span style="background-color: #00ADD8;width: 5.15514%;" class="progress-item"></span><span style="background-color: #41b883;width: 4.95524%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 4.88310%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.31512%;" class="progress-item"></span><span style="background-color: #b07219;width: 2.19295%;" class="progress-item"></span><span style="background-color: #3178c6;width: 1.31956%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.80143%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.72950%;" class="progress-item"></span><span style="background-color: #4E9906;width: 0.54318%;" class="progress-item"></span><span style="background-color: #8f14e9;width: 0.41061%;" class="progress-item"></span><span style="background-color: #663399;width: 0.37429%;" class="progress-item"></span><span style="background-color: #DA3434;width: 0.31904%;" class="progress-item"></span><span style="background-color: #D12127;width: 0.08577%;" class="progress-item"></span><span style="background-color: #DA5B0B;width: 0.07825%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.05374%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.03047%;" class="progress-item"></span><span style="background-color: #7e7eff;width: 0.01647%;" class="progress-item"></span><span style="background-color: #427819;width: 0.01217%;" class="progress-item"></span><span style="background-color: #f7931e;width: 0.01143%;" class="progress-item"></span><span style="background-color: #8ea64c;width: 0.00872%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.00584%;" class="progress-item"></span><span style="background-color: #f0a9f0;width: 0.00468%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.00174%;" class="progress-item"></span>
             </span>
           </div>
 
@@ -176,7 +176,7 @@
                         Rust
                     </span>
                     <span class="percent">
-                        30.78%
+                        30.62%
                     </span>
             </li>
             <li style="animation-delay: 150ms;">
@@ -195,7 +195,7 @@
                         C++
                     </span>
                     <span class="percent">
-                        17.98%
+                        17.88%
                     </span>
             </li>
             <li style="animation-delay: 300ms;">
@@ -214,7 +214,7 @@
                         Typst
                     </span>
                     <span class="percent">
-                        14.40%
+                        14.83%
                     </span>
             </li>
             <li style="animation-delay: 450ms;">
@@ -233,7 +233,7 @@
                         Python
                     </span>
                     <span class="percent">
-                        12.44%
+                        12.37%
                     </span>
             </li>
             <li style="animation-delay: 600ms;">
@@ -252,7 +252,7 @@
                         Go
                     </span>
                     <span class="percent">
-                        5.18%
+                        5.16%
                     </span>
             </li>
             <li style="animation-delay: 750ms;">
@@ -271,7 +271,7 @@
                         Vue
                     </span>
                     <span class="percent">
-                        4.98%
+                        4.96%
                     </span>
             </li>
             <li style="animation-delay: 900ms;">
@@ -290,7 +290,7 @@
                         JavaScript
                     </span>
                     <span class="percent">
-                        4.89%
+                        4.88%
                     </span>
             </li>
             <li style="animation-delay: 1050ms;">
@@ -309,7 +309,7 @@
                         SCSS
                     </span>
                     <span class="percent">
-                        2.33%
+                        2.32%
                     </span>
             </li>
             <li style="animation-delay: 1200ms;">
@@ -328,7 +328,7 @@
                         Java
                     </span>
                     <span class="percent">
-                        2.20%
+                        2.19%
                     </span>
             </li>
             <li style="animation-delay: 1350ms;">
@@ -347,7 +347,7 @@
                         TypeScript
                     </span>
                     <span class="percent">
-                        1.33%
+                        1.32%
                     </span>
             </li>
             <li style="animation-delay: 1500ms;">
@@ -366,7 +366,7 @@
                         Shell
                     </span>
                     <span class="percent">
-                        0.81%
+                        0.80%
                     </span>
             </li>
             <li style="animation-delay: 1650ms;">
@@ -404,7 +404,7 @@
                         Nushell
                     </span>
                     <span class="percent">
-                        0.53%
+                        0.54%
                     </span>
             </li>
             <li style="animation-delay: 1950ms;">
